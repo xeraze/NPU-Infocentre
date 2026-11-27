@@ -1,4 +1,4 @@
-import { Menu, Shield, X } from 'lucide-react'
+import { Menu } from 'lucide-react'
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 
@@ -16,7 +16,11 @@ export default function SiteHeader() {
       <div className="site-header__masthead">
         <div className="site-header__inner">
           <Link to="/" className="brand" onClick={() => setMenuOpen(false)} aria-label="Національна поліція України — довідковий центр ГУНП м. Одеса">
-            <span className="brand__symbol"><Shield size={31} strokeWidth={1.45} /></span>
+            <img
+              className="brand__symbol"
+              src="./favicon.svg"
+              alt="Емблема Національної поліції України"
+            />
             <span className="brand__copy">
               <span className="brand__name">НАЦІОНАЛЬНА ПОЛІЦІЯ УКРАЇНИ</span>
               <span className="brand__caption">ДОВІДКОВИЙ ЦЕНТР · ГУНП М. ОДЕСА</span>

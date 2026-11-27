@@ -1,4 +1,4 @@
-import { ArrowLeft, FileText, ShieldCheck } from 'lucide-react'
+import { ArrowLeft, Clock, FileText, ShieldCheck } from 'lucide-react'
 import { Link, Navigate, useParams } from 'react-router-dom'
 import DepartmentIcon from '../components/DepartmentIcon'
 import { departments, getRankRequirement, rankNames, rankTimes } from '../data/departments'
@@ -51,7 +51,7 @@ export default function DepartmentPage() {
               <article className="rank-row" key={rank}>
                 <span className="rank-row__number">{String(rankNumber).padStart(2, '0')}</span>
                 <div className="rank-row__main"><h3>{rank}</h3><p>{getRankRequirement(department, rankNumber)}</p></div>
-                <span className="rank-row__time"><Clock3 size={14} />{rankTimes[rankNumber - 1]}</span>
+                <span className="rank-row__time"><Clock size={14} />{rankTimes[rankNumber - 1]}</span>
               </article>
             )
           })}
