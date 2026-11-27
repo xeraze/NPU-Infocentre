@@ -18,7 +18,7 @@ export default function SiteHeader() {
           <Link to="/" className="brand" onClick={() => setMenuOpen(false)} aria-label="Національна поліція України — довідковий центр ГУНП м. Одеса">
             <img
               className="brand__symbol"
-              src="./favicon.svg"
+              src={`${import.meta.env.BASE_URL}favicon.svg`}
               alt="Емблема Національної поліції України"
             />
             <span className="brand__copy">
