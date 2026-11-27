@@ -33,7 +33,7 @@ button { color: inherit; }
 .site-header__masthead { border-bottom: 1px solid var(--line); }
 .site-header__inner { width: min(var(--content-width), calc(100% - 56px)); min-height: 108px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: inline-flex; align-items: center; gap: 18px; min-width: 0; }
-.brand__symbol { width: 58px; height: 58px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid var(--line-dark); color: var(--navy); background: #fff; }
+.brand__symbol { width: 58px; height: 58px; display: grid; place-items: center; flex: 0 0 auto; border: 0; color: var(--navy); background: transparent; }
 .brand__copy { display: flex; flex-direction: column; gap: 7px; }
 .brand__name { color: var(--navy-deep); font-size: 16px; font-weight: 700; letter-spacing: .035em; }
 .brand__caption { color: #5f6e7c; font-size: 10px; font-weight: 700; letter-spacing: .13em; }
