@@ -6,6 +6,7 @@ const navItems = [
   { to: '/', label: 'Головна', end: true },
   { to: '/departments', label: 'Підрозділи', end: false },
   { to: '/ranks', label: 'Система звань', end: false },
+  { to: '/exam', label: 'Тестування', end: false },
 ]
 
 export default function SiteHeader() {
